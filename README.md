@@ -3,6 +3,7 @@
 A clean, responsive contact form with client-side validation built with HTML, CSS, and JavaScript.
 
 **Features**
+
 ✅ Form Fields: Name, Email, Message, and Submit button
 
 ✅ Real-time Validation: Immediate feedback as you type
@@ -16,6 +17,7 @@ A clean, responsive contact form with client-side validation built with HTML, CS
 ✅ Accessible: Proper labels and focus states
 
 **Validation Rules**
+
 Name: Required, minimum 2 characters
 
 Email: Required, valid email format
@@ -23,6 +25,7 @@ Email: Required, valid email format
 Message: Required, 10-500 characters
 
 **Files**
+
 index.html - Main form structure
 
 style.css - Styling and responsive design
